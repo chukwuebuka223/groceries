@@ -1,0 +1,56 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    background-color: antiquewhite;
+    justify-content: center;
+   
+    align-items: center;
+}
+.grocery-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+     height: 80vh;
+     background-color: darkolivegreen;
+     color: white;
+     border: 1px solid;
+     object-fit: contain;
+     border-radius: 20px;
+     width: 50%;
+     
+
+}
+input{
+    border-radius: 10%;
+    padding:1% ;
+
+}
+button{
+    border-radius: 10px;
+    background-color: aqua;
+    border: none;
+    cursor: pointer;
+    width: 100px;
+    padding: 5px;
+    
+}
+button:hover{
+background-color: aquamarine;
+}
+ul{
+    cursor: pointer;
+    list-style-type: none;
+    gap: 10%;
+}
+li{
+    transition: background-color 0.5s;
+    width: 380px;
+    
+}
+li:hover{
+    background-color: aquamarine;
+}
